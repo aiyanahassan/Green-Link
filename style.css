@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+     http://127.0.0.1:3000/project.html
+    background-color: #f0fdf4;
+    color: #2e7d32; 
+ 
+}
+
+
+  header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+  nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+  .hero {
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .section {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .feature{
+    background-color: white;
+    border-left: 6px solid #00796b;
+    padding: 1.5em;
+    flex: 1 1 300px;
+    max-width: 350px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+   .features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-around;
+  }
+
+  .feature:hover {
+    transform: translateY(-5px);
+  }
+  
+  footer {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+
+ 
+  .ab {
+    background-color: #66bb6a;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+  }
+  
+  .ab:hover {
+    background-color: #43a047;
+  }
+  

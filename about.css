@@ -1,0 +1,68 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5fff5;
+    color: #333;
+  }
+  
+  header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 1em;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  nav {
+    margin-top: 0.5em;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 1em;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a.active, nav a:hover {
+    text-decoration: underline;
+  }
+  
+  .about, .activities {
+    padding: 2em;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .activities {
+    background-color: #e8f5e9;
+    margin-top: 2em;
+  }
+  
+  .activity-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-top: 1em;
+  }
+  
+  .activity-card {
+    flex: 1 1 45%;
+    background-color: white;
+    border-left: 5px solid #4caf50;
+    padding: 1em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1em;
+    background-color: #2e7d32;
+    color: white;
+    margin-top: 2em;
+  }
+  

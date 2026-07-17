@@ -1,0 +1,58 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+nav {
+    margin-top: 0.5em;
+}
+  
+  header {
+    background-color: #245d27;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  nav a {
+    color: white;
+    margin: 0 1em;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a.active, nav a:hover {
+    text-decoration: underline;
+  }
+.projects {
+    padding: 2em;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #e0f2f1;
+    text-align: center;
+  }
+  
+  .project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    justify-content: center;
+    margin-top: 2em;
+  }
+  
+  .project-card {
+    background-color: white;
+    border-left: 6px solid #00796b;
+    padding: 1.5em;
+    flex: 1 1 300px;
+    max-width: 350px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+  
+  .project-card:hover {
+    transform: translateY(-5px);
+  }
+  

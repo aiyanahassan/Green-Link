@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Join Us | GreenLink</title>
+  <link rel="stylesheet" href="join.css" />
+</head>
+<body>
+  <header>
+    <h1>GreenLink</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="join.html" class="active">Join</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="join">
+    <h2>Join the Green Movement</h2>
+    <p>Become a part of GreenLink and contribute to meaningful environmental change.</p>
+
+    <form class="join-form" onsubmit="return showMessage()">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="role">Join As</label>
+      <select id="role" name="role" required>
+        <option value="">-- Select --</option>
+        <option value="volunteer">Volunteer</option>
+        <option value="organization">Organization</option>
+        <option value="business">Business Partner</option>
+      </select>
+
+      <label for="message">Tell us why you want to join</label>
+      <textarea id="message" name="message" rows="4" placeholder="I'm passionate about..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="confirmation" class="confirmation-message"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GreenLink. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      const confirmation = document.getElementById('confirmation');
+      confirmation.innerText = "Thank you for joining GreenLink! We'll reach out to you soon.";
+      confirmation.style.display = "block";
+      return false; 
+    }
+  </script>
+</body>
+</html>

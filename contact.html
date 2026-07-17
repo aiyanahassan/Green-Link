@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | GreenLink</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>GreenLink</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="join.html">Join</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <div class="contact-intro">
+      <h2>Let’s Build a Greener Tomorrow, Together 🌍</h2>
+      <p>Have an idea, a question, or want to partner with us? We’d love to hear from you. Use the form below or reach out via email or phone.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-form-box">
+        <form class="contact-form" onsubmit="return contactMessage()">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+
+        <div id="contact-confirmation" class="confirmation-message"></div>
+      </div>
+
+      <div class="contact-info-box">
+        
+        <h3>📧 Email</h3>
+        <p><a href="mailto:contact@greenlink.org">contact@greenlink.org</a></p>
+
+        <h3>📞 Phone</h3>
+        <p>+91 98765 43210</p>
+
+        <h3>🌐 Social Media</h3>
+        <p>
+          <a href="#">Instagram</a> |
+          <a href="#">LinkedIn</a> |
+          <a href="#">Twitter</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="map-box">
+      <h3>Find Us on the Map</h3>
+      <div class="map-placeholder">
+        <p>[ Google Maps Integration Coming Soon ]</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GreenLink. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function contactMessage() {
+      const confirmBox = document.getElementById("contact-confirmation");
+      confirmBox.innerText = "Thank you for contacting us! We'll respond shortly.";
+      confirmBox.style.display = "block";
+      return false; // Prevent actual form submission
+    }
+  </script>
+</body>
+</html>
